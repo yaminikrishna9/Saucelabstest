@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="tests" name="Failed suite [Suite]">
+  <listeners>
+    <listener class-name="utilities.List"/>
+  </listeners>
+  <test thread-count="3" parallel="tests" name="firefoxTest(failed)">
+    <parameter name="os" value="Linux"/>
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="testCases.TestCreateAccount">
+        <methods>
+          <include name="CreateAcc"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- testCases.TestCreateAccount -->
+    </classes>
+  </test> <!-- firefoxTest(failed) -->
+  <test thread-count="3" parallel="tests" name="Linux-chrome(failed)">
+    <parameter name="os" value="Linux"/>
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="testCases.TestCreateAccount">
+        <methods>
+          <include name="CreateAcc"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- testCases.TestCreateAccount -->
+    </classes>
+  </test> <!-- Linux-chrome(failed) -->
+</suite> <!-- Failed suite [Suite] -->
